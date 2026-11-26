@@ -68,7 +68,7 @@
       {
         "version": "2.0.11",
         "uploadedAt": "2026-11-26T06:17:25Z",
-        "changelog": "更新为 React 界面，并修复 Windows 编码与路径处理问题。"
+        "changelog": "更新为 React 界面"
       },
       {
         "version": "1.3.11",
