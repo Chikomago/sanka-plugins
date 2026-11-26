@@ -63,8 +63,13 @@
     "name": "DDAS PLUS",
     "description": "整合深绘与 PIM CAS 自动化，共用配置编辑、日志、浏览器和任务管理能力。",
     "category": "效率工具",
-    "version": "1.3.11",
+    "version": "2.0.11",
     "versions": [
+      {
+        "version": "2.0.11",
+        "uploadedAt": "2026-11-26T06:17:25Z",
+        "changelog": "更新为 React 界面，并修复 Windows 编码与路径处理问题。"
+      },
       {
         "version": "1.3.11",
         "uploadedAt": "2026-08-24T11:28:42Z",
@@ -91,7 +96,7 @@
       "windows"
     ],
     "is_encrypted": false,
-    "download_url": "https://github.com/Chikomago/ddas-plus/releases/latest/download/ddas-plus-plugin.zip",
+    "download_url": "https://github.com/Chikomago/ddas-plus/releases/download/v2.0.11/ddas-plus-plugin.zip",
     "runtime": [
       "python"
     ],
