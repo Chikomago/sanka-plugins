@@ -63,8 +63,13 @@
     "name": "DDAS PLUS",
     "description": "整合深绘与 PIM CAS 自动化，共用配置编辑、日志、浏览器和任务管理能力。",
     "category": "效率工具",
-    "version": "2.0.11",
+    "version": "2.1.10",
     "versions": [
+      {
+        "version": "2.1.10",
+        "uploadedAt": "2026-11-30T10:37:11Z",
+        "changelog": "新增选图配置，支持按 PZAA 编号批量填图、备选图排序、鞋图角度和本地配置模板。"
+      },
       {
         "version": "2.0.11",
         "uploadedAt": "2026-11-26T06:17:25Z",
@@ -96,7 +101,7 @@
       "windows"
     ],
     "is_encrypted": false,
-    "download_url": "https://github.com/Chikomago/ddas-plus/releases/download/v2.0.11/ddas-plus-plugin.zip",
+    "download_url": "https://github.com/Chikomago/ddas-plus/releases/download/v2.1.10/ddas-plus-plugin.zip",
     "runtime": [
       "python"
     ],
